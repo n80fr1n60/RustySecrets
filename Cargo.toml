@@ -35,7 +35,7 @@ protobuf-codegen = "3.7"
 
 [dev-dependencies]
 criterion = "0.8.2"
-itertools = "0.14"
+itertools = "0.15"
 quickcheck = "1.1"
 flate2 = "1.1"
 rand = "0.10"
