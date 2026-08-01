@@ -94,7 +94,7 @@ jobs:
         run: cargo +stable llvm-cov --lcov --output-path lcov.info --ignore-filename-regex '.*/target/.*/build/.*/out/.*'
 
       - name: Upload default coverage to Coveralls
-        uses: coverallsapp/github-action@648a8eb78e6d50909eff900e4ec85cab4524a45b # v2.3.6
+        uses: coverallsapp/github-action@8d6379e14d29928660c4ba802d8e85393440b329 # v2.3.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           file: lcov.info
@@ -107,7 +107,7 @@ jobs:
         run: cargo +stable llvm-cov --all-features --lcov --output-path lcov-dss.info --ignore-filename-regex '.*/target/.*/build/.*/out/.*'
 
       - name: Upload dss coverage to Coveralls
-        uses: coverallsapp/github-action@648a8eb78e6d50909eff900e4ec85cab4524a45b # v2.3.6
+        uses: coverallsapp/github-action@8d6379e14d29928660c4ba802d8e85393440b329 # v2.3.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           file: lcov-dss.info
@@ -117,7 +117,7 @@ jobs:
           debug: true
 
       - name: Finish Coveralls build
-        uses: coverallsapp/github-action@648a8eb78e6d50909eff900e4ec85cab4524a45b # v2.3.6
+        uses: coverallsapp/github-action@8d6379e14d29928660c4ba802d8e85393440b329 # v2.3.8
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           parallel-finished: true
